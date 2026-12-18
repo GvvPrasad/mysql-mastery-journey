@@ -1,19 +1,5 @@
 # Data types
 
-/*
-Every column has a data type that controls what it can store. 
-The ones most uses: INT (whole numbers), 
-VARCHAR(n) (text up to n characters), 
-DECIMAL(p,s) (exact numbers with p digits in total, s after the decimal point; use it for money), 
-FLOAT/DOUBLE (approximate numbers), 
-DATE (a calendar date), 
-DATETIME and TIMESTAMP (date plus time), 
-ENUM (one value from a fixed list) and 
-SET (zero or more values from a fixed list). 
-DATETIME stores the value exactly as given; 
-TIMESTAMP is stored in UTC and shown in the session's time zone. 
-*/
-
 use sakila;
 
 # What is the type of payment.amount, rental.rental_date and film.rating?

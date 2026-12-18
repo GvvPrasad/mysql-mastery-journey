@@ -1,8 +1,6 @@
 # SELECT and FROM, aliases and DISTINCT
 
-
 use sakila;
-
 
 # Show all columns for the first 10 rows of actor.
 select * from actor limit 10;
